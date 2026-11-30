@@ -1,0 +1,22 @@
+.service-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: start;
+}
+.service-summary .s-board { grid-template-columns: minmax(0, 1fr); }
+.service-summary__photo { margin: 0; }
+.service-summary__photo img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--r);
+  border: 1px solid var(--hair);
+}
+.service-summary__photo figcaption {
+  margin-top: 8px;
+  color: var(--c-ink-soft);
+  font-size: .9rem;
+}
+@media (max-width: 740px) {
+  .service-summary { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+}
