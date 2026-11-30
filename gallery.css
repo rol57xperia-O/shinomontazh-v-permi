@@ -1,0 +1,24 @@
+.s-hero__photo img { object-position: 50% 32%; }
+.s-hero__photo a, .workshop-gallery__head a { text-underline-offset: .18em; }
+.workshop-gallery__head a { width: fit-content; color: var(--c-accent); font-weight: 600; }
+.workshop-gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(18px, 3vw, 34px);
+}
+.workshop-gallery figure { margin: 0; }
+.workshop-gallery figure a { display: block; border-radius: var(--r); }
+.workshop-gallery img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--r);
+  border: 1px solid var(--hair);
+}
+.workshop-gallery img[src$="approach.webp"] { object-position: center 44%; }
+.workshop-gallery figcaption { margin-top: 8px; color: var(--c-ink-soft); font-size: .9rem; }
+
+@media (max-width: 560px) {
+  .workshop-gallery__grid { grid-template-columns: minmax(0, 1fr); }
+}
